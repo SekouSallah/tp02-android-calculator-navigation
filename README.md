@@ -1,10 +1,5 @@
 # TP02 — Calculatrice & Navigation entre écrans
 
-**Android Natif — Java**  
-**ENSET Mohammedia | Master 1 BDCC | Développement Mobile Multi-Plateforme**
-
----
-
 Ce TP comporte deux séries indépendantes, chacune explorant des concepts différents du développement Android natif. J'ai choisi de les garder dans des projets séparés pour éviter les conflits de configuration.
 
 ## Série A — Calculatrice scientifique
